@@ -1,0 +1,4 @@
+# Raw evidence may contain personal data: review before publishing
+*.evtx
+*.pcap
+*.pcapng
